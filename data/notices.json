@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "regions": [
     {
       "code": "chungbuk",
@@ -22016,6 +22016,24 @@
       "firstSeen": "2026-11-26"
     },
     {
+      "id": "PBLN_000000000128191",
+      "title": "2026년 대구 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)",
+      "summary": "2026년도 지역거점 AX 혁신 기술개발 사업의 신규 지원대상 연구개발과제를 다음과 같이 재공고하오니 수행하고자 하는 자는 신청하여 주시기 바랍니다. ☞ 대구광역시 소재 기업ㆍ기관ㆍ대학ㆍ연구소 등 - 주관연구개발기관으로 신청하는 기업의 경우는 접수 마감일 현재 기업부설연구소를 보유하고 있는 법인사업자여야 함 ※ 역외 소재 기관이 주관연구개발기관으로 참여하는 경우, 협약체결 전까지 본사 또는 연구소의 대구 이전 완료 필요 ※ 자세한 지원대상 공고문 참조 ☞ 첨단 바이오 제품 표준 AX 제조 공정 연구개발비 지원 ※ 자세한 지원내용 공고문 참조",
+      "target": "중소기업",
+      "applyMethod": "온라인 접수 (범부처통합연구지원시스템)",
+      "contact": "대구디지털혁신진흥원 지역거점 AX 혁신 기술개발 사업단 (선정평가 일정 및 절차 문의) 과제관리팀 바이오ㆍ헬스케어 담당자 053-215-3618, harryk@dip.or.kr / (과제 제안요구서 관련 문의) 바이오ㆍ헬스케어 PM 053-215-3603, raxia.jjh@gmail.com / (연구개발계획서 전산등록 관련 문의) IRIS 콜센터 1877-2041",
+      "applyUrl": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024977&ancmPrg=ancmIng",
+      "org": "과학기술정보통신부",
+      "field": "기술",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-27",
+      "endAt": "2026-12-04",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128191",
+      "firstSeen": "2026-11-30"
+    },
+    {
       "id": "PBLN_000000000128064",
       "title": "2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고",
       "summary": "해외 K-브랜드 위조상품 유통에 따른 우리기업의 피해를 예방하고 피해 발생 시, 정부가 기업과 함께 대응하기 위한「2026년 K-브랜드 정부인증제도」의 참여기업 모집을 다음과 같이 공고합니다. ☞ 「중소기업기본법」제2조 및 시행령 제3조,「중견기업 성장 촉진 및 경쟁력 강화에 관한 특별법」제2조 및 시행령 제2조에 해당하는 중소ㆍ중견기업 - 생산국 및 수출국(사용예정국)에 기업 자체상표(국가인증상표의 지정상품 범위에 해당)가 출원 또는 등록되어 있을 것 - 신청 상품이 국내 인증기준(별첨3)을 충족할 것 ☞ 비용 지원, 모니터링 결과 제공ㆍ실태조사 지원 - 비용 지원 : 정품인증기술 도입에 필요한 비용을 기업별로 최대 2억원 지원 - 모니터링 결과 제공ㆍ실태조사 : 해외 소비자가 정ㆍ가품 여부를 확인한 결과를 정부가 실시간으로 모니터링하고 기업에 그 결과를 제공하며, 대규모 침해 확인 시 현지 실태조사 지원",
@@ -22304,6 +22322,24 @@
       "firstSeen": "2026-11-27"
     },
     {
+      "id": "PBLN_000000000128188",
+      "title": "2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 공고",
+      "summary": "소상공인의 온라인시장 진출 및 판로 지원을 위한 「2026년 소상공인 온라인 홍보 지원사업」을 다음과 같이 공고하오니, 많은 참여를 바랍니다. ☞ 온라인 홍보를 희망하는「소상공인기본법」 제2조에 따른 소상공인 ※ 자세한 지원대상 공고문 참조 ☞ 제품 키워드, 배너 광고 등 디지털 광고 지원 - (기초 컨설팅) 업종 및 보유제품을 기반으로 타겟고객 등을 분석하여 광고목표를 설정하는 등 일대일 컨설팅 지원 - (광고 지원) 네이버, 카카오 등 포탈 광고(검색ㆍ배너ㆍ플레이스)지원 - (코칭 지원) 온ㆍ오프라인 홍보 코칭(1일) 제공을 통해 홍보역량 향상을 통한 소상공인 자생력 강화를 지원 - (성과 분석) 광고지원 과정 중 대쉬보드(현황판) 제공 및 광고집행 완료 후 개별 소상공인 대상 광고 보고서 제공",
+      "target": "소상공인",
+      "applyMethod": "온라인 접수 (판판대로)",
+      "contact": "온판상담소 1899-0309",
+      "applyUrl": "https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603041300&sprtBizTrgtYn=Y&groupNo=",
+      "org": "중소벤처기업부",
+      "field": "경영",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-26",
+      "endAt": "2026-12-10",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128188",
+      "firstSeen": "2026-11-30"
+    },
+    {
       "id": "PBLN_000000000122516",
       "title": "침해사고 예방을 위한 취약점 점검 무료 지원 모집 공고",
       "summary": "최근 기업 대상 개인정보 유출 및 랜섬웨어 감염 사례가 지속적으로 발생하는 것과 관련하여 과학기술정보통신부와 한국인터넷진흥원은 사이버 위협에 노출된 민간 기업 및 비영리 기관을 대상으로 홈페이지 및 IT자산에 대한 취약점 점검(ASM 활용)을 지원하고 있습니다. ☞ 도메인 또는 IP를 보유한 기업 및 비영리기관 ☞ 외부에 노출된 우리 회사 정보 확인, 해커가 노릴 수 있는 취약 지점 분석, 다크웹 유출 정보 탐지, 위험도별 결과 리포트 제공",
@@ -22518,6 +22554,78 @@
       "deadlineNote": "",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128174",
       "firstSeen": "2026-11-27"
+    },
+    {
+      "id": "PBLN_000000000128195",
+      "title": "2027년 상반기 국제식품박람회(개별) 수산식품 참가업체 모집 공고",
+      "summary": "해양수산부와 한국농수산식품유통공사는 2027년 상반기 국제식품박람회에 한국관으로 참가할 국내 수산식품 수출업체를 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 수산가공식품 수출이 가능한 생산업체 또는 수출업체 ☞ 참가비용, 운송통관비, 기타 지원(1회 참가 비용 최대 600만원) - 참가비용: 임차ㆍ장치비, 비품 임차, 온라인 등록ㆍ홍보 등 오프라인 박람회 부스 운영 비용, 등록비, 가상부스비, 필수 마케팅 비용 등 온라인 박람회 참가 비용 - 운송통관비 : 수산식품 운송통관비(정식 전시품 통관에 한함) - 기타 : 박람회 주최 측에서 직접 부과하는 필수 보험료(20만원 이내), 통역비(박람회 기간동안 1인/일 일본 25천엔 이내, 유럽 220유로 이내, 기타 지역 US$ 200 이내)",
+      "target": "중소기업",
+      "applyMethod": "온라인 접수(국제식품박람회 홈페이지)",
+      "contact": "(박람회 사업 관련 문의) 한국농수산식품유통공사 수산사업단 061-931-0859, hwi24@at.or.kr (K-Food Trade 제품등록 관련 문의) K-Food Trade 운영팀 02-2122-0233 (박람회 신청 홈페이지 오류 문의) 한국농수산식품유통공사 디지털 운영부 AI 061-931-1394",
+      "applyUrl": "https://global.at.or.kr/expo/front/M0000108/ocl/view.do?oclId=OM000114",
+      "org": "해양수산부",
+      "field": "수출",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-27",
+      "endAt": "2026-12-11",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128195",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "PBLN_000000000128192",
+      "title": "2027년 상반기 국제식품박람회(종합) 통합한국관 수산식품 참가업체 모집 공고",
+      "summary": "해양수산부와 한국농수산식품유통공사는 2027년 상반기 국제식품박람회에 한국관으로 참가할 국내 수산식품 수출업체를 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞ 수산가공식품 수출이 가능한 생산업체 또는 수출업체 ☞ 기본 부스, 운송통관비 등 지원 - 기본 부스 : 1개 부스 임차비, 등록비, 장치비, 기본 비품 등 기본 부스 운영 비용(쇼케이스, 시식대, 테이블, 의자, 전기1kw 등) - 운송통관비 등 : 운송통관비, 냉장(냉동) 비품임차비(24시간 전기료 지원 포함), 통역원 고용비 1회 참가 당 최대 150만원 지원",
+      "target": "중소기업",
+      "applyMethod": "온라인 접수(국제식품박람회 홈페이지)",
+      "contact": "(박람회 사업 관련 문의) 한국농수산식품유통공사 수산사업단 061-931-0859, hwi24@at.or.kr (K-Food Trade 제품등록 관련 문의) K-Food Trade 운영팀 02-2122-0233 (박람회 신청 홈페이지 오류 문의) 한국농수산식품유통공사 디지털 운영부 AI 061-931-1394",
+      "applyUrl": "https://global.at.or.kr/expo/front/ocl/view.do?oclId=OM000115",
+      "org": "해양수산부",
+      "field": "수출",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-27",
+      "endAt": "2026-12-11",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128192",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "PBLN_000000000128190",
+      "title": "2027년 상반기 무역지원센터 연계 국제박람회(일본 오사카ㆍ호주 멜버른ㆍ케냐 나이로비) 참가업체 모집 공고",
+      "summary": "한국 수산식품의 판로개척 및 판매 활성화를 위해 2027년 무역지원센터 연계 상반기 국제박람회 참가업체를 아래와 같이 모집하오니 참가를 희망하는 업체의 많은 신청 바랍니다. ☞ 해외시장 진출을 희망하는 국내 수산식품 생산(가공)업체 또는 수출업체 ☞ 홍보 부스 내 업체별 샘플 비치 및 바이어 상담 장소 지원",
+      "target": "중소기업",
+      "applyMethod": "온라인 접수(온라인 사업신청 통합시스템)",
+      "contact": "수협중앙회 무역사업부 02-2240-5604",
+      "applyUrl": "https://biz.k-seafoodtrade.kr/apply/export_view.php?biz_data=aWR4PTEwMTEyOSZiaXpfc3RhdHVzPSZzdGFydFBhZ2U9Jmxpc3RObz0mdGFibGU9Y3NfYml6JnNlYXJjaF9pdGVtX2Noaz0mc2VhcmNoX21lbV9pdGVtPSZzZWFyY2hfYml6X2l0ZW09JnNlYXJjaF9vcmRlcj0mc2VhcmNoX2RheT0mc2VhcmNoX2RheV9zdHI9JnBhcnRfaWR4PTQ=||",
+      "org": "해양수산부",
+      "field": "수출",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-27",
+      "endAt": "2026-12-11",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128190",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "PBLN_000000000128189",
+      "title": "2027년 상반기 한국관 운영 국제수산박람회(보스턴ㆍ바르셀로나ㆍ방콕ㆍ도쿄) 참가업체 모집 공고",
+      "summary": "한국 수산식품의 판로개척 및 판매 활성화를 위해 2027년도 상반기 국제수산박람회 한국관 참가업체를 아래와 같이 모집하오니 참가를 희망하는 업체의 많은 신청 바랍니다. ☞ 국내 수산식품 생산(가공)업체 또는 수출업체 ☞ 부스임차비, 장치비, 기본비품(진열대, 상담테이블) 전액지원 - 추가비품(활어수조, 냉동ㆍ냉장고 등), 전시품 운송ㆍ통관비, 통역비 일부지원(150만원 한도)",
+      "target": "중소기업",
+      "applyMethod": "온라인 접수(온라인 사업신청 통합시스템)",
+      "contact": "수협중앙회 무역사업부 02-2240-5604",
+      "applyUrl": "https://biz.k-seafoodtrade.kr/apply/export_view.php?biz_data=aWR4PTEwMTEyOCZiaXpfc3RhdHVzPSZzdGFydFBhZ2U9Jmxpc3RObz0mdGFibGU9Y3NfYml6JnNlYXJjaF9pdGVtX2Noaz0mc2VhcmNoX21lbV9pdGVtPSZzZWFyY2hfYml6X2l0ZW09JnNlYXJjaF9vcmRlcj0mc2VhcmNoX2RheT0mc2VhcmNoX2RheV9zdHI9JnBhcnRfaWR4PTQ=||",
+      "org": "해양수산부",
+      "field": "수출",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-27",
+      "endAt": "2026-12-11",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128189",
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "PBLN_000000000128069",
@@ -22770,6 +22878,24 @@
       "deadlineNote": "",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128076",
       "firstSeen": "2026-11-23"
+    },
+    {
+      "id": "PBLN_000000000128185",
+      "title": "2026년 4차 반도체 첨단패키징 실증센터 구축사업 수혜기업 모집 공고",
+      "summary": "2026년도 산업통상부와 전남광주통합특별시가 지원하는「반도체 첨단패키징 실증센터 구축사업」의 일환으로 반도체 및 첨단패키징 관련 기업의 기술경쟁력 강화와 사업화 촉진을 위한 기업지원 프로그램 4차 수혜기업을 모집하오니, 관심 있는 기업의 많은 참여를 바랍니다. ☞ 국내 반도체 패키징 산업 종사 기업 - 반도체 패키징 산업 및 전ㆍ후방 연관 제품(기술) 분야 영위 기업 - 전남광주통합특별시 외 기업 : 선정 후 협약체결 시 이전 계획 제출 및 협약기간 내 전남광주통합특별시로 이전 완료를 원칙으로 함(본사, 지사, 연구소 등) ☞ 기술지원(성능 및 신뢰성평가) - 반도체ㆍ디스플레이ㆍ이차전지ㆍ센서 등 개발제품에 대한 성능 시험분석 및 장비 활용 지원 ※ 자세한 지원내용 공고문 참조",
+      "target": "중소기업",
+      "applyMethod": "이메일 접수(yb7457@gjtp.or.kr)\r\n※ 제출기한 내 접수해야 하며 제출 후 담당자 연락 必",
+      "contact": "광주테크노파크 산업기술실증센터 062-602-0201, 8609 / yb7457@gjtp.or.kr",
+      "applyUrl": "",
+      "org": "산업통상부",
+      "field": "기술",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": "2026-11-26",
+      "endAt": "2026-12-18",
+      "deadlineNote": "",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128185",
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "PBLN_000000000127812",
@@ -31338,6 +31464,24 @@
       "deadlineNote": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128114",
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "PBLN_000000000128194",
+      "title": "2027년 조달청 우수제품 지정계획 공고",
+      "summary": "2027년도 조달청 우수제품 지정 계획을 아래와 같이 공고합니다. ☞ 「조달사업에 관한 법률 제26조」(우수조달물품등의 지정) 제1항 제1호에서 정한 기업이 생산하는 물품 및 소프트웨어로서「우수조달물품 지정관리 규정」 제4조에 해당하는 제품 ☞ 조달청 우수제품 지정 지원 ※ 자세한 지원내용 공고문 참조",
+      "target": "중소기업",
+      "applyMethod": "온라인 접수 (조달청)\r\n※ 자세한 지원방법 공고문 참조",
+      "contact": "종합쇼핑몰 지원센터 02-590-8840, 8830, 8831, 8832, 8834, 8836, 8848, 8850, 8888",
+      "applyUrl": "https://www.pps.go.kr/kor/content.do?key=00297",
+      "org": "조달청",
+      "field": "기술",
+      "regionCode": "nationwide",
+      "regionName": "전국",
+      "startAt": null,
+      "endAt": null,
+      "deadlineNote": "차수별 상이",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128194",
+      "firstSeen": "2026-11-30"
     }
   ]
 }
