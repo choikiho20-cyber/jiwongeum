@@ -47,8 +47,10 @@ const today = new Date().toISOString().slice(0, 10);
 const store = JSON.parse(await readFile(STORE, "utf8"));
 
 // 수집분의 80%가 중소기업 대상(수출·기술 사업)이라 메일에는 소상공인 것만 담는다
+// 수집은 전국 16개 광역(법인도구가 씀)이지만 아침 메일은 지역 트리에 있는 충북·강원·전국만 담는다
+const mailed = new Set(store.regions.map((r) => r.name));
 const all = store.notices
-  .filter((n) => n.target.includes("소상공인"))
+  .filter((n) => mailed.has(n.regionName) && n.target.includes("소상공인"))
   .map((n) => ({ ...n, dday: daysLeft(n.endAt, today) }));
 
 const urgent = all.filter((n) => DEADLINE_DAYS.includes(n.dday));

@@ -32,7 +32,10 @@ export default function Home() {
   // 정적 생성이라 빌드 시점 기준으로 D-day를 굳힌다. 매일 아침 수집 후 재빌드하면 항상 맞는다.
   const today = new Date().toISOString().slice(0, 10);
 
+  // 수집은 전국 16개 광역(법인도구가 씀)이지만 이 화면은 지역 트리에 있는 충북·강원·전국만 보여 준다
+  const shown = new Set(store.regions.map((r) => r.name));
   const notices = (store.notices as Notice[])
+    .filter((n) => shown.has(n.regionName))
     .map((n) => ({ ...n, dday: daysLeft(n.endAt, today) }))
     .filter((n) => n.dday === null || n.dday >= 0);
 

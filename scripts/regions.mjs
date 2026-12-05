@@ -1,6 +1,7 @@
 // 기업마당 hashtags에는 광역 태그(충북, 강원 …)만 들어온다.
 // 전국 공고는 16개 광역이 전부 붙어 나오므로 태그 개수로 전국 여부를 가른다.
-// 시군은 태그에 없어서 소관기관명·공고명에서 따로 뽑는다.
+// 시군은 태그에 없어서 소관기관명·공고명에서 따로 뽑는다(충북·강원만).
+// 광주·전남은 2026년 통합돼 태그·기관명이 「전남광주」 하나다 — 그래서 광역이 17개가 아니라 16개.
 
 const AREA_TAGS = [
   "서울", "부산", "대구", "인천", "전남광주", "대전", "울산", "세종",
@@ -10,10 +11,25 @@ const AREA_TAGS = [
 // 태그가 이 개수 이상이면 특정 지역 사업이 아니라 전국 사업으로 본다
 const NATIONWIDE_THRESHOLD = 15;
 
-// 우리가 다루는 광역
+// 16개 광역 전부 (태그 → 공식 이름). 법인도구가 전국 회사 주소로 고르므로 다 모은다.
+// 사이트 화면·아침 메일은 REGION_TREE에 있는 충북·강원·전국만 보여 준다(page.tsx·notify.mjs).
 const OURS = {
-  충북: { code: "chungbuk", name: "충청북도" },
+  서울: { code: "seoul", name: "서울특별시" },
+  부산: { code: "busan", name: "부산광역시" },
+  대구: { code: "daegu", name: "대구광역시" },
+  인천: { code: "incheon", name: "인천광역시" },
+  전남광주: { code: "jeonnam-gwangju", name: "전남광주통합특별시" },
+  대전: { code: "daejeon", name: "대전광역시" },
+  울산: { code: "ulsan", name: "울산광역시" },
+  세종: { code: "sejong", name: "세종특별자치시" },
+  경기: { code: "gyeonggi", name: "경기도" },
   강원: { code: "gangwon", name: "강원특별자치도" },
+  충북: { code: "chungbuk", name: "충청북도" },
+  충남: { code: "chungnam", name: "충청남도" },
+  전북: { code: "jeonbuk", name: "전북특별자치도" },
+  경북: { code: "gyeongbuk", name: "경상북도" },
+  경남: { code: "gyeongnam", name: "경상남도" },
+  제주: { code: "jeju", name: "제주특별자치도" },
 };
 
 const SIGUN = [
@@ -50,7 +66,7 @@ const SIGUN = [
 
 export const NATIONWIDE = { code: "nationwide", name: "전국", parent: null };
 
-// 우리 대상이 아니면 null을 돌려준다 (서울·경기 등 남의 지역 공고는 저장하지 않는다)
+// 태그가 광역 목록에 없으면 null (지금은 16개 전부 받으므로 실제로는 나오지 않는다)
 export function classifyRegion(item) {
   const tags = String(item.hashtags ?? "").split(",").map((s) => s.trim());
   const areas = AREA_TAGS.filter((a) => tags.includes(a));
